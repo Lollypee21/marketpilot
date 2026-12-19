@@ -1,0 +1,54 @@
+MARKETPILOT — INSTALL GUIDE (Windows)
+=====================================
+
+This zip contains only NEW/UPDATED files. Unzipping and copying replaces
+ONLY these files. Your .env, marketpilot.db, db.py and voice.py are safe
+and stay exactly where they are.
+
+WHAT TO DO (no terminal needed)
+-------------------------------
+1. Right-click MarketPilot-kit.zip → Extract All → Extract.
+2. Open the MarketPilot-kit folder that appears.
+3. Select everything inside it (Ctrl+A), copy (Ctrl+C).
+4. Open your INNER app folder:  Downloads\marketpilot\marketpilot
+   (the folder that already contains app.py and marketpilot.db).
+5. Paste (Ctrl+V). If Windows asks "Replace the files?" → click Replace.
+6. Double-click Start MarketPilot.bat. Your browser opens.
+7. In the browser: Ctrl+Shift+R once (hard refresh).
+
+THEN: open a terminal in that folder and run:  python seed.py
+(demo data — your own data is backed up first)
+
+FILES IN THIS KIT
+-----------------
+app.py                redesigned app (new look + Business Dashboard)
+test_app.py           app tests (14 checks)
+pilot.py              assistant engine (bug fixes + date-proof clock)
+test_pilot.py         engine tests (205 checks)
+config.toml           professional theme (Start bat installs it)
+seed.py               demo data generator
+Start MarketPilot.bat one-click launcher
+Get Phone Link.bat    temporary public link for phones/demos
+make_slides.py        slide deck generator
+MarketPilot-slides.pptx  the 5-slide deck (export to PDF)
+SUBMISSION.md         title + description + checklist
+VIDEO_SCRIPT.md       2-minute video storyboard
+DEMO_SCRIPT.md        Main Hall demo script + judge Q&A
+README.md             repo readme (privacy-clean)
+BUILD_LOG.md          full build log
+INSTALL.txt           this file
+
+PHONE ACCESS
+------------
+Same WiFi (home/office):
+1. Connect the phone to the SAME WiFi as the laptop.
+2. Start the app on the laptop.
+3. In the terminal, look for: Network URL: http://192.168.x.x:8501
+4. Open that address in the phone browser (allow Python through the
+   Windows firewall if it asks).
+5. Optional: browser menu -> "Add to home screen" to get an app icon.
+
+Any network, outside the house:
+1. Start the app on the laptop.
+2. Double-click Get Phone Link.bat.
+3. Open the https link it prints on any phone, anywhere.

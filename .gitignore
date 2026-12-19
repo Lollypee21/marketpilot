@@ -1,0 +1,22 @@
+# Secrets and real data — NEVER upload
+.env
+*.db
+backups/
+
+# Environments and tools
+venv/
+__pycache__/
+cloudflared.exe
+
+# Old backups and tool artifacts — delete these locally too
+*.before_env
+*.original
+pilot_backup.py
+CLINE_PROMPT.md
+envvar.py
+
+# PC-specific installers (not part of the product)
+install.py
+update.py
+
+.DS_Store

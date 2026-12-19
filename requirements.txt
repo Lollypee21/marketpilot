@@ -1,0 +1,7 @@
+streamlit>=1.40
+assemblyai
+pandas
+
+python-dotenv
+google-genai
+tzdata
